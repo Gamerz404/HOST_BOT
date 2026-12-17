@@ -1,5 +1,0 @@
-.env
-__pycache__/
-*.pyc
-received_files/
-reports/
